@@ -1,0 +1,2 @@
+// Characters feature exports
+export {};

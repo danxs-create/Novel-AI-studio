@@ -1,0 +1,2 @@
+// Puter integration placeholders
+export {};

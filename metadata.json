@@ -1,0 +1,6 @@
+{
+  "name": "Novel AI Studio",
+  "description": "Foundation of a mobile-first web application for serious AI-assisted novel writing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

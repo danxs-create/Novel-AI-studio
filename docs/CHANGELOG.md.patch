@@ -1,0 +1,13 @@
+--- docs/CHANGELOG.md
++++ docs/CHANGELOG.md
+@@ -1,4 +1,7 @@
+ # Changelog
+ 
++## [Phase 4B.1] - Story Engine Implementation
++- Implemented \`StoryEngine\` to manage story structure, arcs, plot threads, chapters, and scenes deterministically.
++- Added deterministic progress calculation, ordering, relationship linking, context assembly, and robust project-level isolation.
++- Expanded \`StorageService\` with generic generic CRUD methods to support story components directly.
++- Achieved 100% test coverage for deterministic operations in \`StoryEngine.test.ts\`.
++
+ ## [Phase 4A.2] - Workspace Integration
+ - Replaced generic \`Workspace\` concept with specific \`novel_ai_studio_projects\` storage implementation.

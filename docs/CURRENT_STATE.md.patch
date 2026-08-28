@@ -1,0 +1,22 @@
+--- docs/CURRENT_STATE.md
++++ docs/CURRENT_STATE.md
+@@ -2,7 +2,7 @@
+ 
+ **Project:** Novel AI Studio
+ **Model:** Gemini 3.1 Pro
+-**Current Phase:** 4A.2 (Project Workspace & Isolation)
++**Current Phase:** 4B.1 (Story Engine)
+ 
+ ## Status
+ 
+@@ -10,7 +10,13 @@
+ 
+ ### What is Built (Phase 1 - 4A.2)
+ 
+ - **Domain Data Models (Phase 4A):** Complete Zod schema and TypeScript interfaces for the entire story architecture (Character, Location, CanonFact, PlotThread, Timeline, Chapter, etc.).
+ - **Data Validation & Engine Stubs (Phase 4A.1):** Runtime parsing rules using Zod, test suites verifying models.
+ - **Project Workspace & Isolation (Phase 4A.2):** \`StorageService\` abstraction using \`localStorage\` for web prototype, and \`PuterStorageService\` ready. Project creation, deletion, context loading, and cross-project strict isolation.
++- **Story Engine (Phase 4B.1):** Deterministic domain-logic layer responsible for managing story structure, arcs, plot threads, chapters, and scenes. Includes deterministic ordering, progress calculation, relationship linking (e.g. Character <-> Scene), and structured context assembly. Storage agnostic and uses rigorous runtime validation.
+ 
+ ### What is Next (Phase 4B.2)
+ 
